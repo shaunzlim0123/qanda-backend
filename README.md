@@ -1,10 +1,11 @@
-# Assignment 3 Backend
+# Qanda Backend
 
 ## Getting Started
 
 ### Installation
 
 Install dependencies:
+
 ```bash
 npm install
 ```
@@ -48,6 +49,7 @@ This removes the database file entirely. The next time the application runs, a n
 ### `npm run test`
 
 Runs the main test suite:
+
 ```bash
 npm run test
 ```
@@ -55,6 +57,7 @@ npm run test
 ### `npm run lint`
 
 Checks code quality and style:
+
 ```bash
 npm run lint
 ```
@@ -68,4 +71,3 @@ http://localhost:5005
 ```
 
 Once the server is running with `npm run start`, navigate to this URL to explore all available endpoints, request parameters, and response formats interactively.
-
